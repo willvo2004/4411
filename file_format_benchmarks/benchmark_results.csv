@@ -1,0 +1,24 @@
+query_name,file_path,elapsed_time,rows_returned
+Full Scan,benchmark_data_simple.csv,0.06472492218017578,1
+Filter,benchmark_data_simple.csv,0.05872297286987305,19987
+Aggregation,benchmark_data_simple.csv,0.04577207565307617,5
+Order By,benchmark_data_simple.csv,0.05921792984008789,10000
+Full Scan,benchmark_data_simple.parquet,0.0025091171264648438,1
+Filter,benchmark_data_simple.parquet,0.011635780334472656,19987
+Aggregation,benchmark_data_simple.parquet,0.0015747547149658203,5
+Order By,benchmark_data_simple.parquet,0.014035940170288086,10000
+Full Scan,benchmark_data_simple.json,0.022041797637939453,1
+Filter,benchmark_data_simple.json,0.029323816299438477,19987
+Aggregation,benchmark_data_simple.json,0.023614883422851562,5
+Order By,benchmark_data_simple.json,0.03215217590332031,10000
+Wide Aggregation,benchmark_data_wide.csv,0.8270459175109863,100000
+Wide Aggregation,benchmark_data_wide.parquet,0.026864051818847656,100000
+Wide Aggregation,benchmark_data_wide.json,0.4964101314544678,100000
+High Cardinality Agg,benchmark_data_cardinality.csv,0.06370711326599121,9999
+High Cardinality Agg,benchmark_data_cardinality.parquet,0.012340068817138672,9999
+High Cardinality Agg,benchmark_data_cardinality.json,0.04556608200073242,9999
+Text Search,benchmark_data_text.csv,0.07124710083007812,0
+Text Search,benchmark_data_text.parquet,0.0020821094512939453,0
+Text Search,benchmark_data_text.json,0.05263495445251465,0
+Multi-table Join,benchmark_data_orders.csv,0.07691693305969238,20
+Multi-table Join,benchmark_data_orders.parquet,0.0046710968017578125,20
